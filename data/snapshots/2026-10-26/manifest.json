@@ -1,0 +1,11 @@
+{
+  "retrieved_at": "2026-10-26T12:57:11Z",
+  "source_base": "https://www.esma.europa.eu/sites/default/files/2024-12",
+  "files": {
+    "CASPS": {"http": "000", "sha256": "", "bytes": 0, "lines": 0},
+    "NCASP": {"http": "000", "sha256": "", "bytes": 0, "lines": 0},
+    "ARTZZ": {"http": "000", "sha256": "", "bytes": 0, "lines": 0},
+    "EMTWP": {"http": "000", "sha256": "", "bytes": 0, "lines": 0},
+    "OTHER": {"http": "000", "sha256": "", "bytes": 0, "lines": 0}
+  }
+}
