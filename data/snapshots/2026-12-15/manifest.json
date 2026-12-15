@@ -1,0 +1,11 @@
+{
+  "retrieved_at": "2026-12-15T01:32:20Z",
+  "source_base": "https://www.esma.europa.eu/sites/default/files/2024-12",
+  "files": {
+    "CASPS": {"http": "200", "sha256": "b2c5bffdf15cfec867a2c2677fb8d1f6809afe4ea5ceba76eb2aaab6cdb1cb25", "bytes": 211374, "lines": 508},
+    "NCASP": {"http": "200", "sha256": "582e779b2962a4cd3375184d84338ce001387f770c8085353998d715d223b37b", "bytes": 40028, "lines": 222},
+    "ARTZZ": {"http": "200", "sha256": "fa1ef4da123e3d49642c69f90a81a88f6c2cc2a0b9471b2108e4dfc635ca7c67", "bytes": 276, "lines": 1},
+    "EMTWP": {"http": "200", "sha256": "b3cab1c1e4c54e22615a486969bed5c91445a93664f49ca51e9e6cd60b593fa2", "bytes": 18356, "lines": 61},
+    "OTHER": {"http": "200", "sha256": "ea59fe709856f130f84b9727ea677cfaba86eb34c0be985322d0eae66908ca6d", "bytes": 260955, "lines": 1144}
+  }
+}
